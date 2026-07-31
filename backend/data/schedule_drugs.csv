@@ -1,0 +1,67 @@
+name,generic_name,salt_composition,manufacturer,category,schedule
+Amoxicillin 500mg,Amoxicillin,Amoxicillin 500mg,Generic,Antibiotic,H
+Azithromycin 500mg,Azithromycin,Azithromycin 500mg,Generic,Antibiotic,H
+Ciprofloxacin 500mg,Ciprofloxacin,Ciprofloxacin 500mg,Generic,Antibiotic,H
+Metronidazole 400mg,Metronidazole,Metronidazole 400mg,Generic,Antibiotic,H
+Doxycycline 100mg,Doxycycline,Doxycycline 100mg,Generic,Antibiotic,H
+Cefixime 200mg,Cefixime,Cefixime 200mg,Generic,Antibiotic,H
+Levofloxacin 500mg,Levofloxacin,Levofloxacin 500mg,Generic,Antibiotic,H
+Clarithromycin 500mg,Clarithromycin,Clarithromycin 500mg,Generic,Antibiotic,H
+Clindamycin 300mg,Clindamycin,Clindamycin 300mg,Generic,Antibiotic,H
+Ampicillin 500mg,Ampicillin,Ampicillin 500mg,Generic,Antibiotic,H
+Metformin 500mg,Metformin,Metformin 500mg,Generic,Antidiabetic,H
+Glimepiride 1mg,Glimepiride,Glimepiride 1mg,Generic,Antidiabetic,H
+Glibenclamide 5mg,Glibenclamide,Glibenclamide 5mg,Generic,Antidiabetic,H
+Sitagliptin 100mg,Sitagliptin,Sitagliptin 100mg,Generic,Antidiabetic,H
+Voglibose 0.2mg,Voglibose,Voglibose 0.2mg,Generic,Antidiabetic,H
+Insulin Glargine,Insulin Glargine,Insulin Glargine 100IU/mL,Generic,Antidiabetic,H
+Atorvastatin 10mg,Atorvastatin,Atorvastatin 10mg,Generic,Cardiovascular,H
+Amlodipine 5mg,Amlodipine,Amlodipine 5mg,Generic,Cardiovascular,H
+Enalapril 5mg,Enalapril,Enalapril 5mg,Generic,Cardiovascular,H
+Losartan 50mg,Losartan,Losartan 50mg,Generic,Cardiovascular,H
+Telmisartan 40mg,Telmisartan,Telmisartan 40mg,Generic,Cardiovascular,H
+Ramipril 5mg,Ramipril,Ramipril 5mg,Generic,Cardiovascular,H
+Metoprolol 50mg,Metoprolol,Metoprolol 50mg,Generic,Cardiovascular,H
+Bisoprolol 5mg,Bisoprolol,Bisoprolol 5mg,Generic,Cardiovascular,H
+Carvedilol 6.25mg,Carvedilol,Carvedilol 6.25mg,Generic,Cardiovascular,H
+Aspirin 75mg,Aspirin,Aspirin 75mg,Generic,Cardiovascular,H
+Clopidogrel 75mg,Clopidogrel,Clopidogrel 75mg,Generic,Cardiovascular,H
+Digoxin 0.25mg,Digoxin,Digoxin 0.25mg,Generic,Cardiovascular,H
+Warfarin 5mg,Warfarin,Warfarin 5mg,Generic,Anticoagulant,H
+Furosemide 40mg,Furosemide,Furosemide 40mg,Generic,Cardiovascular,H
+Prednisolone 5mg,Prednisolone,Prednisolone 5mg,Generic,Corticosteroid,H
+Dexamethasone 0.5mg,Dexamethasone,Dexamethasone 0.5mg,Generic,Corticosteroid,H
+Hydrocortisone 10mg,Hydrocortisone,Hydrocortisone 10mg,Generic,Corticosteroid,H
+Betamethasone 0.5mg,Betamethasone,Betamethasone 0.5mg,Generic,Corticosteroid,H
+Omeprazole 20mg,Omeprazole,Omeprazole 20mg,Generic,GI,H
+Pantoprazole 40mg,Pantoprazole,Pantoprazole 40mg,Generic,GI,H
+Rabeprazole 20mg,Rabeprazole,Rabeprazole 20mg,Generic,GI,H
+Domperidone 10mg,Domperidone,Domperidone 10mg,Generic,GI,H
+Metoclopramide 10mg,Metoclopramide,Metoclopramide 10mg,Generic,GI,H
+Levothyroxine 50mcg,Levothyroxine,Levothyroxine 50mcg,Generic,Thyroid,H
+Propylthiouracil 50mg,Propylthiouracil,Propylthiouracil 50mg,Generic,Thyroid,H
+Carbimazole 5mg,Carbimazole,Carbimazole 5mg,Generic,Thyroid,H
+Salbutamol 4mg,Salbutamol,Salbutamol 4mg,Generic,Respiratory,H
+Theophylline 100mg,Theophylline,Theophylline 100mg,Generic,Respiratory,H
+Montelukast 10mg,Montelukast,Montelukast 10mg,Generic,Respiratory,H
+Cetirizine 10mg,Cetirizine,Cetirizine 10mg,Generic,Antihistamine,H
+Fexofenadine 120mg,Fexofenadine,Fexofenadine 120mg,Generic,Antihistamine,H
+Diazepam 5mg,Diazepam,Diazepam 5mg,Generic,Anxiolytic,H1
+Alprazolam 0.25mg,Alprazolam,Alprazolam 0.25mg,Generic,Anxiolytic,H1
+Clonazepam 0.5mg,Clonazepam,Clonazepam 0.5mg,Generic,Anxiolytic,H1
+Lorazepam 1mg,Lorazepam,Lorazepam 1mg,Generic,Anxiolytic,H1
+Nitrazepam 5mg,Nitrazepam,Nitrazepam 5mg,Generic,Sedative,H1
+Phenobarbitone 30mg,Phenobarbitone,Phenobarbitone 30mg,Generic,Antiepileptic,H1
+Phenytoin 100mg,Phenytoin,Phenytoin 100mg,Generic,Antiepileptic,H1
+Carbamazepine 200mg,Carbamazepine,Carbamazepine 200mg,Generic,Antiepileptic,H1
+Sodium Valproate 200mg,Sodium Valproate,Sodium Valproate 200mg,Generic,Antiepileptic,H1
+Tramadol 50mg,Tramadol,Tramadol 50mg,Generic,Analgesic,H1
+Codeine Phosphate 15mg,Codeine,Codeine Phosphate 15mg,Generic,Analgesic,H1
+Buprenorphine 0.2mg,Buprenorphine,Buprenorphine 0.2mg,Generic,Analgesic,X
+Morphine 10mg,Morphine,Morphine Sulphate 10mg,Generic,Analgesic,X
+Fentanyl 25mcg Patch,Fentanyl,Fentanyl 25mcg/hr,Generic,Analgesic,X
+Oxycodone 5mg,Oxycodone,Oxycodone 5mg,Generic,Analgesic,X
+Pentazocine 25mg,Pentazocine,Pentazocine 25mg,Generic,Analgesic,X
+Ketamine 10mg/mL,Ketamine,Ketamine HCl 10mg/mL,Generic,Anaesthetic,X
+Pethidine 50mg,Pethidine,Pethidine 50mg,Generic,Analgesic,X
+Methadone 5mg,Methadone,Methadone 5mg,Generic,Analgesic,X
